@@ -78,7 +78,7 @@ html, body {
 
 .numbers-container p {
     /* color changed: cleaner, softer orange */
-    background-color: purple;
+    background-color: rgb(113, 3, 113);
     height: 6.4vh;
     width: 6.4vh;
     display: flex;
@@ -91,6 +91,7 @@ html, body {
     color: #fff;
     font-size: 1.1rem;
     transition: all 0.2s ease;
+    user-select: none;
 }
 
 .numbers-container p:hover {
